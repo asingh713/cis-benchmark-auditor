@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cis-benchmark-auditor"
+version = "1.0.0"
+description = "Cross-platform CIS Benchmark security auditor for macOS, Linux, and Windows"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+color = ["colorama>=0.4.6"]
+
+[project.scripts]
+cis-auditor = "cis_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
